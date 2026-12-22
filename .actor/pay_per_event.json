@@ -1,0 +1,10 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "events": {
+    "apify-default-dataset-item": {
+      "eventTitle": "Redirect Mapped",
+      "eventDescription": "Charged per legacy URL mapped to a target URL.",
+      "eventPriceUsd": 0.005
+    }
+  }
+}

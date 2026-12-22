@@ -1,0 +1,49 @@
+{
+  "title": "301 Redirect Mapper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "oldSitemapUrl": {
+      "title": "Legacy Sitemap XML URL (optional)",
+      "type": "string",
+      "description": "URL of the old website sitemap.xml (e.g. https://old-store.com/sitemap.xml).",
+      "editor": "textfield"
+    },
+    "newSitemapUrl": {
+      "title": "New Sitemap XML URL (optional)",
+      "type": "string",
+      "description": "URL of the new website sitemap.xml (e.g. https://new-store.com/sitemap.xml).",
+      "editor": "textfield"
+    },
+    "oldUrls": {
+      "title": "Legacy URLs List (optional)",
+      "type": "array",
+      "description": "Direct list of legacy URLs/paths if not using oldSitemapUrl.",
+      "editor": "stringList",
+      "prefill": [
+        "https://old-store.example/product/minimal-running-shoe",
+        "https://old-store.example/category/accessories",
+        "https://old-store.example/about-our-brand"
+      ]
+    },
+    "newUrls": {
+      "title": "New URLs List (optional)",
+      "type": "array",
+      "description": "Direct list of new URLs/paths if not using newSitemapUrl.",
+      "editor": "stringList",
+      "prefill": [
+        "https://new-store.example/products/minimal-running-shoe",
+        "https://new-store.example/collections/accessories",
+        "https://new-store.example/pages/about"
+      ]
+    },
+    "maxUrls": {
+      "title": "Max Legacy URLs",
+      "type": "integer",
+      "description": "Maximum number of legacy URLs to map (1-5000).",
+      "default": 1000,
+      "minimum": 1,
+      "maximum": 5000
+    }
+  }
+}

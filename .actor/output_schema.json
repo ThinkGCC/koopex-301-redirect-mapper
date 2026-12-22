@@ -1,0 +1,26 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "301 Redirect Map Output",
+  "description": "Shopify-ready CSV ('Redirect from', 'Redirect to') and JSON redirect mappings.",
+  "type": "object",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Redirect Map Table",
+      "description": "Mapped redirects with confidence scores.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    },
+    "downloadCsv": {
+      "type": "string",
+      "title": "Download Shopify CSV",
+      "description": "Direct CSV importable into Shopify Admin > Content > Menus > URL Redirects.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?clean=true&format=csv"
+    },
+    "results": {
+      "type": "string",
+      "title": "Full Dataset (JSON)",
+      "description": "Complete JSON redirect mappings.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?clean=true&format=json"
+    }
+  }
+}

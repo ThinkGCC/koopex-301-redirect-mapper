@@ -1,0 +1,34 @@
+{
+  "actorSpecification": 1,
+  "name": "ecommerce-301-redirect-mapper",
+  "title": "E-commerce Migration 301 Redirect Mapper",
+  "description": "Automatically matches legacy sitemap/store URLs to new site URLs using slug and token similarity to generate Shopify-ready 301 redirect maps.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "ts-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "301 Redirect Mappings",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": [
+              "Redirect from",
+              "Redirect to",
+              "confidenceScore",
+              "matchType"
+            ]
+          },
+          "display": {
+            "component": "table"
+          }
+        }
+      }
+    }
+  }
+}
